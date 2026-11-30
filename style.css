@@ -1,0 +1,174 @@
+
+body {
+    background-color: #E0F7FA;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, 
+                 "Helvetica Neue", Arial, sans-serif;
+    color: #4B5A6A;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.calculator-container {
+    background-color: #FFFFFF; 
+    padding: 32px;             
+    border-radius: 15px;       
+    
+    /* Width and Centering */
+    max-width: 800px;          
+    width: 90%;                
+    margin: 50px auto;   
+    box-shadow: 0 15px 30px rgba(0, 71, 75, 0.15); 
+
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: row;
+    gap: 30px; 
+}
+
+.input-section,
+.output-section {
+    flex: 1;
+}
+
+/* For Input */
+
+.input-field {
+
+    width: 100%;
+    padding: 10px 12px; 
+    margin: 8px 0 16px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem; 
+    background-color: #fff;
+    box-sizing: border-box; 
+}
+
+
+
+
+label,
+.form-control >p{ 
+    display: block;         
+    font-size: 0.9rem;    
+    font-weight: 600;       
+    color: #4B5A6A;      
+    margin-bottom: 6px;     
+}
+
+.tip-buttons-container {
+    display: grid;                    
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;                          
+    margin-bottom: 16px;                
+}
+
+.tip-persent-btn {
+    padding: 10px;
+    width: 100%;
+    background-color: #00474B;
+    color: #FFF;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;         
+    font-weight: 700;         
+    text-align: center;        
+    cursor: pointer;           
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out; 
+}
+
+.tip-percent-btn:hover {
+    background-color: #26C2AD; 
+    color: #00474B;           
+}
+
+.tip-percent-btn.active {
+    background-color: #00AFDF; 
+    color: #00474B;         
+}
+
+/* For Output  */
+
+.output-section {
+    background-color: #00474B; 
+    padding: 30px 25px;        
+    border-radius: 8px;      
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
+    gap: 20px;        
+}
+
+
+.result-line {
+    
+    display: flex;             
+    justify-content: space-between;
+    align-items: center;  
+}
+
+
+.output-section .result-line:last-of-type { 
+    margin-bottom: 30px; 
+}
+
+
+.result-label p {
+    color: #FFFFFF;           
+    font-size: 0.9rem;         
+    margin: 0;                 
+    font-weight: 600;          
+}
+
+
+.result-label span {
+    color: #7FA8A9;           
+    font-size: 0.8rem;         
+    display: block;            
+                               
+}
+
+
+.result-value span { 
+    color: #26C2AD;          
+    font-size: 2.2rem;        
+    font-weight: 700;         
+    display: block;           
+    text-align: right;        
+                              
+}
+
+/* For button */
+
+.reset-btn {
+    width: 100%;  
+    padding: 12px;
+
+    /* Appearance */
+    background-color: #26C2AD; 
+    color: #00474B;           
+    border: none;              
+    border-radius: 4px;        
+
+    /* Typography */
+    font-size: 1.1rem;         
+    font-weight: 700;          
+    text-transform: uppercase; 
+    text-align: center;        
+
+    /* Interactivity */
+    cursor: pointer;           
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out; 
+}
+
+/* Hover state */
+.reset-btn:hover {
+    background-color: #9FE8DF;  
+    color: #00474B;             
+}
+
+/* Active state for the Reset button (when clicked) */
+.reset-btn:active {
+    background-color: #00474B;  
+    color: #9FE8DF;             
+}
